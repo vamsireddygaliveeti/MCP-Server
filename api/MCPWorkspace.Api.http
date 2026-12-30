@@ -1,0 +1,12 @@
+@host = http://localhost:5098
+
+GET {{host}}/
+###
+GET {{host}}/api/health
+###
+GET {{host}}/api/mcp/tools
+###
+POST {{host}}/api/mcp/tools/call
+Content-Type: application/json
+
+{"name":"get_my_notes","arguments":{}}

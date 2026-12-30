@@ -1,6 +1,6 @@
 # MCP Workspace
 
-Hi, I am Vamsi. This is my personal project to learn MCP (Model Context Protocol).
+Hi, I am Vamsi. I built this personal project to learn MCP (Model Context Protocol).
 
 I made a simple notes app. React is the front page. .NET is the middle part. Python is the MCP server. Notes are saved in SQLite database.
 
@@ -31,13 +31,13 @@ React page -> .NET API -> Python MCP server -> SQLite notes
 
 ## Project folders
 
-I kept frontend and backend separate because it is clean and easy to understand. Combining all files in one folder will make it messy.
+I aligned the project in simple folders so it is easy to see.
 
 ```text
 MCP-Server/
-  frontend/        React page, port 5173
-  dotnet-backend/  .NET API, port 5098
-  backend/         Python MCP server, port 8000
+  web/       React page, port 5173
+  api/       .NET API, port 5098
+  mcp/       Python MCP server, port 8000
   README.md
   .gitignore
 ```
@@ -49,7 +49,7 @@ Open 3 terminals.
 Terminal 1, Python MCP server:
 
 ```powershell
-cd backend
+cd mcp
 uv sync
 uv run python main.py
 ```
@@ -57,13 +57,13 @@ uv run python main.py
 Terminal 2, .NET API:
 
 ```powershell
-dotnet run --project dotnet-backend/MCPWorkspace.Api/MCPWorkspace.Api.csproj --launch-profile http
+dotnet run --project api/MCPWorkspace.Api.csproj --launch-profile http
 ```
 
 Terminal 3, React page:
 
 ```powershell
-cd frontend
+cd web
 npm install
 npm run dev
 ```
@@ -80,8 +80,6 @@ Then open http://localhost:5173 and click **Skip sign-in**.
 
 Screenshot will be added here soon.
 
-<!-- ![MCP Workspace](docs/screenshot.png) -->
-
 ## Future plan
 
 - Add real Email / GitHub sign in
@@ -91,6 +89,6 @@ Screenshot will be added here soon.
 
 ## Note
 
-This is a local demo project. Please do not put it on internet without real login first. Local `.env`, database, and build files are ignored by git, so they will not upload to GitHub.
+This is my local demo project. Please do not put it on internet without real login first. Local `.env`, database, and build files are ignored by git, so they will not upload to GitHub.
 
 Thank you for checking my project.
