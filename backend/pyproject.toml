@@ -1,0 +1,11 @@
+[project]
+name = "mcp-workspace-server"
+version = "0.1.0"
+description = "Local Python MCP server for the MCP Workspace notes demo"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.12.4",
+    "mcp[cli]>=1.17.0",
+    "sqlalchemy>=2.0.44",
+]
